@@ -45,7 +45,7 @@
       z-index: 1000;
       display: flex;
       gap: 8px;
-      background: rgba(12, 27, 51, 0.9);
+      background: rgba(12, 27, 51, 0.92);
       backdrop-filter: blur(8px);
       padding: 6px 10px;
       border-radius: 30px;
@@ -89,7 +89,7 @@
       background: radial-gradient(circle at top, var(--navy-light), var(--navy));
       color: var(--ivory);
       text-align: center;
-      padding: 70px 20px 60px;
+      padding: 72px 20px 60px;
       position: relative;
       border-bottom: 3px solid var(--gold);
     }
@@ -117,7 +117,7 @@
     }
 
     .hero-subtitle {
-      font-size: 1.1rem;
+      font-size: 1.05rem;
       color: var(--gold-soft);
       letter-spacing: 2px;
       margin-bottom: 8px;
@@ -163,7 +163,7 @@
       margin-top: 4px;
     }
 
-    /* Container & Cards */
+    /* Container & Section Headers */
     .container {
       max-width: 920px;
       margin: 0 auto;
@@ -190,7 +190,7 @@
       grid-template-columns: repeat(4, 1fr);
       gap: 12px;
       max-width: 540px;
-      margin: 0 auto 20px;
+      margin: 0 auto 10px;
     }
 
     .count-box {
@@ -328,18 +328,25 @@
       border: 2px solid var(--gold);
     }
 
-    /* Buttons */
+    /* Action Buttons */
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
     .btn {
       display: inline-block;
-      margin-top: 12px;
-      padding: 11px 22px;
+      padding: 10px 18px;
       background: var(--navy);
       color: var(--gold);
       text-decoration: none;
       border-radius: 30px;
       font-weight: 600;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       border: 1px solid var(--gold);
+      cursor: pointer;
       transition: transform 0.2s ease, background 0.2s ease;
     }
 
@@ -348,7 +355,18 @@
       transform: translateY(-2px);
     }
 
-    /* Photo Gallery (4 more photos = 6 total) */
+    .btn-outline {
+      background: transparent;
+      color: var(--navy);
+      border: 1.5px solid var(--navy);
+    }
+
+    .btn-outline:hover {
+      background: var(--navy);
+      color: var(--gold);
+    }
+
+    /* Photo Gallery */
     .gallery-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -423,12 +441,3 @@
     <!-- Dharmachakra SVG -->
     <svg class="chakra-icon" viewBox="0 0 100 100">
       <circle cx="50" cy="50" r="42" />
-      <circle cx="50" cy="50" r="10" />
-      <line x1="50" y1="8" x2="50" y2="92" />
-      <line x1="8" y1="50" x2="92" y2="50" />
-      <line x1="20.3" y1="20.3" x2="79.7" y2="79.7" />
-      <line x1="79.7" y1="20.3" x2="20.3" y2="79.7" />
-    </svg>
-
-    <div class="hero-subtitle serif">
-
